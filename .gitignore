@@ -1,0 +1,15 @@
+# Build artifacts
+*.o
+*.ko
+*.mod.c
+*.mod
+*.metadata
+*.cmd
+.tmp_versions
+modules.order
+Module.symvers
+.cache.mk
+.vcache_main.o.cmd
+.vcache.ko.cmd
+.vcache.mod.o.cmd
+*.a
